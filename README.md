@@ -1,6 +1,4 @@
-# My Dictionary (Kotlin + Jetpack Compose)
-
-# 📖 DictionaryWidget
+#  📖 My Dictionary (Kotlin + Jetpack Compose)
 
 **Discover the meaning of words without leaving your home screen!**
 
