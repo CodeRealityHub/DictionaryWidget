@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">My Dictionary</string>
+    <string name="widget_description">Shows a saved word and its meaning</string>
+</resources>
